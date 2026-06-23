@@ -94,6 +94,6 @@ Available for freelance projects involving:
 
 ## Contact
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/amalrajmt
 
 Open to freelance and custom development projects.
